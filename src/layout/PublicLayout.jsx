@@ -1,11 +1,13 @@
 
 const PublicLayout = () => {
+
   return (
     <>
-    First
-    <h1>Public Layout</h1>
+      <section>
+        <h1>Public Layout</h1>
+      </section>
     </>
-  )
-}
+  );
+};
 
-export default PublicLayout
+export default PublicLayout;

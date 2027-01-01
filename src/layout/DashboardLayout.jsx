@@ -1,7 +1,7 @@
 
 const DashboardLayout = () => {
   return (
-    <>first</>
+    <>Dashboard Layout</>
   )
 }
 

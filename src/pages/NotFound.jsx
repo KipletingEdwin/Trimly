@@ -1,7 +1,7 @@
 
 const NotFound = () => {
   return (
-    <>first</>
+    <>Not Found</>
   )
 }
 
