@@ -7,11 +7,11 @@ import { BookingPage } from "./pages/BookingPage";
 export const router = createBrowserRouter([
     {
         path: '/',
-        element: <PublicLayout/>,
+        element: <BookingPage/>,
         errorElement: <NotFound/>
     },
     {
         path: 'booking',
-        element: <BookingPage/>
+        element: <PublicLayout/>
     }
 ])
